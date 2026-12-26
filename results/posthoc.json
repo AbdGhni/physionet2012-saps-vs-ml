@@ -1,0 +1,50 @@
+{
+ "avertissement": "post hoc, exploratoire",
+ "C4_moins_C3": {
+  "tous": {
+   "deces": 1153,
+   "C3": 0.018,
+   "C4": 0.0342,
+   "delta": 0.0162,
+   "ic95": [
+    0.0055,
+    0.0268
+   ]
+  },
+  "sans_deces_a_2_jours": {
+   "deces": 948,
+   "C3": 0.0207,
+   "C4": 0.0303,
+   "delta": 0.0096,
+   "ic95": [
+    -0.003,
+    0.0221
+   ]
+  },
+  "sans_deces_a_5_jours": {
+   "deces": 677,
+   "C3": 0.0269,
+   "C4": 0.0234,
+   "delta": -0.0035,
+   "ic95": [
+    -0.0174,
+    0.0104
+   ]
+  }
+ },
+ "comptes_ajoutes_aux_valeurs": {
+  "delta": 0.0082,
+  "ic95": [
+   0.0043,
+   0.0121
+  ]
+ },
+ "comptes_seuls_moins_SAPS": {
+  "delta": 0.0499,
+  "ic95": [
+   0.0302,
+   0.0684
+  ]
+ },
+ "deces_avec_survie_d_un_jour": 59
+}

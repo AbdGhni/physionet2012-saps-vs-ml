@@ -1,0 +1,829 @@
+{
+ "n": 8000,
+ "deces": 1153,
+ "prevalence": 0.1441,
+ "seuil_utilite": 0.02,
+ "empreintes_issues": {
+  "Outcomes-b.txt": "1305f29734da374a809483229a99f33a9230aa8d4fa74b1a2d6ad788136423d5",
+  "Outcomes-c.txt": "0b32dcb7753c0f18f2f5fde498a28618b8879c5e527ce0dae8ad120dd7e205c9"
+ },
+ "modeles": {
+  "M0": {
+   "auroc": 0.6693,
+   "ic95": [
+    0.6517,
+    0.6871
+   ],
+   "auprc": 0.2772,
+   "brier": 0.1161
+  },
+  "M2_saps24": {
+   "auroc": 0.8135,
+   "ic95": [
+    0.8016,
+    0.8258
+   ],
+   "auprc": 0.4078,
+   "brier": 0.1028
+  },
+  "M1_saps24": {
+   "auroc": 0.8092,
+   "ic95": [
+    0.7972,
+    0.8214
+   ],
+   "auprc": 0.4094,
+   "brier": 0.1032
+  },
+  "M2_tout24": {
+   "auroc": 0.8315,
+   "ic95": [
+    0.8197,
+    0.8429
+   ],
+   "auprc": 0.4521,
+   "brier": 0.099
+  },
+  "M1_tout24": {
+   "auroc": 0.8202,
+   "ic95": [
+    0.8092,
+    0.8325
+   ],
+   "auprc": 0.4336,
+   "brier": 0.1012
+  },
+  "M2_tout48": {
+   "auroc": 0.8657,
+   "ic95": [
+    0.8553,
+    0.8761
+   ],
+   "auprc": 0.5553,
+   "brier": 0.0887
+  },
+  "M1_tout48": {
+   "auroc": 0.8523,
+   "ic95": [
+    0.8415,
+    0.8633
+   ],
+   "auprc": 0.5258,
+   "brier": 0.0925
+  },
+  "abl_tout_comptes24": {
+   "auroc": 0.8398,
+   "ic95": [
+    0.8286,
+    0.8505
+   ],
+   "auprc": 0.4607,
+   "brier": 0.0979
+  },
+  "abl_comptes24": {
+   "auroc": 0.7192,
+   "ic95": [
+    0.7048,
+    0.7342
+   ],
+   "auprc": 0.2814,
+   "brier": 0.1144
+  },
+  "abl_derniere24": {
+   "auroc": 0.8301,
+   "ic95": [
+    0.8187,
+    0.8414
+   ],
+   "auprc": 0.4435,
+   "brier": 0.0994
+  },
+  "abl_derniere_tirage24_0": {
+   "auroc": 0.8161,
+   "ic95": [
+    0.8036,
+    0.8276
+   ],
+   "auprc": 0.427,
+   "brier": 0.1015
+  },
+  "abl_derniere_tirage24_1": {
+   "auroc": 0.8142,
+   "ic95": [
+    0.8021,
+    0.8264
+   ],
+   "auprc": 0.4187,
+   "brier": 0.102
+  },
+  "abl_derniere_tirage24_2": {
+   "auroc": 0.8117,
+   "ic95": [
+    0.7989,
+    0.8239
+   ],
+   "auprc": 0.4262,
+   "brier": 0.1016
+  },
+  "abl_derniere_tirage24_3": {
+   "auroc": 0.8114,
+   "ic95": [
+    0.7995,
+    0.8231
+   ],
+   "auprc": 0.4191,
+   "brier": 0.1022
+  },
+  "abl_derniere_tirage24_4": {
+   "auroc": 0.8158,
+   "ic95": [
+    0.8036,
+    0.8278
+   ],
+   "auprc": 0.4186,
+   "brier": 0.1018
+  },
+  "abl_derniere_tirage24_5": {
+   "auroc": 0.8167,
+   "ic95": [
+    0.8045,
+    0.828
+   ],
+   "auprc": 0.4213,
+   "brier": 0.1017
+  },
+  "abl_derniere_tirage24_6": {
+   "auroc": 0.813,
+   "ic95": [
+    0.8009,
+    0.8245
+   ],
+   "auprc": 0.415,
+   "brier": 0.1024
+  },
+  "abl_derniere_tirage24_7": {
+   "auroc": 0.8131,
+   "ic95": [
+    0.8011,
+    0.8249
+   ],
+   "auprc": 0.4262,
+   "brier": 0.1017
+  },
+  "abl_derniere_tirage24_8": {
+   "auroc": 0.8184,
+   "ic95": [
+    0.8063,
+    0.83
+   ],
+   "auprc": 0.4324,
+   "brier": 0.101
+  },
+  "abl_derniere_tirage24_9": {
+   "auroc": 0.8159,
+   "ic95": [
+    0.8037,
+    0.8277
+   ],
+   "auprc": 0.4269,
+   "brier": 0.1015
+  }
+ },
+ "contrastes": {
+  "C1_principal": {
+   "modeles": [
+    "M2_saps24",
+    "M0"
+   ],
+   "delta": 0.1442,
+   "ic95": [
+    0.1281,
+    0.1606
+   ],
+   "lecture": "utile",
+   "ic95_avec_reentrainement": [
+    0.1188,
+    0.1541
+   ],
+   "note": "lecture officielle : modèle figé ; l'intervalle avec réentraînement est une sensibilité",
+   "delta_b": 0.1371,
+   "delta_c": 0.1514
+  },
+  "C2": {
+   "modeles": [
+    "M2_saps24",
+    "M1_saps24"
+   ],
+   "delta": 0.0044,
+   "ic95": [
+    -0.0018,
+    0.0106
+   ],
+   "lecture": "équivalent",
+   "ic95_avec_reentrainement": [
+    -0.0047,
+    0.0167
+   ],
+   "note": "lecture officielle : modèle figé ; l'intervalle avec réentraînement est une sensibilité",
+   "delta_b": 0.0069,
+   "delta_c": 0.0018
+  },
+  "C3": {
+   "modeles": [
+    "M2_tout24",
+    "M2_saps24"
+   ],
+   "delta": 0.018,
+   "ic95": [
+    0.0116,
+    0.0242
+   ],
+   "lecture": "non conclu",
+   "ic95_avec_reentrainement": [
+    0.003,
+    0.0244
+   ],
+   "note": "lecture officielle : modèle figé ; l'intervalle avec réentraînement est une sensibilité",
+   "delta_b": 0.0229,
+   "delta_c": 0.0133
+  },
+  "C4": {
+   "modeles": [
+    "M2_tout48",
+    "M2_tout24"
+   ],
+   "delta": 0.0342,
+   "ic95": [
+    0.0267,
+    0.0417
+   ],
+   "lecture": "utile",
+   "ic95_avec_reentrainement": [
+    0.0254,
+    0.0469
+   ],
+   "note": "lecture officielle : modèle figé ; l'intervalle avec réentraînement est une sensibilité",
+   "delta_b": 0.0263,
+   "delta_c": 0.042
+  },
+  "explo_logit_contre_saps": {
+   "modeles": [
+    "M1_saps24",
+    "M0"
+   ],
+   "delta": 0.1398,
+   "ic95": [
+    0.1247,
+    0.1552
+   ],
+   "lecture": "utile",
+   "ic95_avec_reentrainement": [
+    0.113,
+    0.1463
+   ],
+   "note": "lecture officielle : modèle figé ; l'intervalle avec réentraînement est une sensibilité",
+   "delta_b": 0.1302,
+   "delta_c": 0.1496
+  },
+  "explo_C2_tout24": {
+   "modeles": [
+    "M2_tout24",
+    "M1_tout24"
+   ],
+   "delta": 0.0113,
+   "ic95": [
+    0.0045,
+    0.0177
+   ],
+   "lecture": "équivalent",
+   "delta_b": 0.0175,
+   "delta_c": 0.0052
+  },
+  "explo_C2_tout48": {
+   "modeles": [
+    "M2_tout48",
+    "M1_tout48"
+   ],
+   "delta": 0.0134,
+   "ic95": [
+    0.0074,
+    0.0193
+   ],
+   "lecture": "équivalent",
+   "delta_b": 0.013,
+   "delta_c": 0.0138
+  }
+ },
+ "ablation": {
+  "M2_tout24": 0.8315,
+  "abl_tout_comptes24": 0.8398,
+  "abl_comptes24": 0.7192,
+  "abl_derniere24": 0.8301,
+  "derniere_tirage_moyenne_10": 0.8146,
+  "derniere_tirage_etendue": [
+   0.8114,
+   0.8184
+  ]
+ },
+ "calibration": {
+  "M0": {
+   "OE": {
+    "valeur": 1.035,
+    "ic95": [
+     0.9829,
+     1.0867
+    ]
+   },
+   "ordonnee": {
+    "valeur": 0.042,
+    "ic95": [
+     -0.021,
+     0.1026
+    ]
+   },
+   "pente": {
+    "valeur": 1.022,
+    "ic95": [
+     0.9101,
+     1.1188
+    ]
+   }
+  },
+  "M1_saps24": {
+   "OE": {
+    "valeur": 1.041,
+    "ic95": [
+     0.9917,
+     1.0911
+    ]
+   },
+   "ordonnee": {
+    "valeur": 0.057,
+    "ic95": [
+     -0.0117,
+     0.1234
+    ]
+   },
+   "pente": {
+    "valeur": 1.02,
+    "ic95": [
+     0.958,
+     1.0846
+    ]
+   }
+  },
+  "M2_saps24": {
+   "OE": {
+    "valeur": 1.098,
+    "ic95": [
+     1.0486,
+     1.1514
+    ]
+   },
+   "ordonnee": {
+    "valeur": 0.132,
+    "ic95": [
+     0.0666,
+     0.2006
+    ]
+   },
+   "pente": {
+    "valeur": 1.012,
+    "ic95": [
+     0.9583,
+     1.0718
+    ]
+   }
+  },
+  "M2_tout24": {
+   "OE": {
+    "valeur": 1.04,
+    "ic95": [
+     0.9939,
+     1.0932
+    ]
+   },
+   "ordonnee": {
+    "valeur": 0.056,
+    "ic95": [
+     -0.0087,
+     0.127
+    ]
+   },
+   "pente": {
+    "valeur": 1.114,
+    "ic95": [
+     1.0494,
+     1.1792
+    ]
+   }
+  },
+  "M2_tout48": {
+   "OE": {
+    "valeur": 1.064,
+    "ic95": [
+     1.0196,
+     1.1159
+    ]
+   },
+   "ordonnee": {
+    "valeur": 0.098,
+    "ic95": [
+     0.0305,
+     0.1757
+    ]
+   },
+   "pente": {
+    "valeur": 1.058,
+    "ic95": [
+     1.0053,
+     1.1187
+    ]
+   }
+  }
+ },
+ "par_unite": {
+  "coronarienne": {
+   "n": 1192,
+   "deces": 143,
+   "M0": {
+    "auroc": 0.7031,
+    "OE": {
+     "valeur": 0.979,
+     "ic95": [
+      0.8509,
+      1.1223
+     ]
+    },
+    "ordonnee": {
+     "valeur": -0.026,
+     "ic95": [
+      -0.1927,
+      0.1417
+     ]
+    },
+    "pente": {
+     "valeur": 1.083,
+     "ic95": [
+      0.8183,
+      1.355
+     ]
+    }
+   },
+   "M2_saps24": {
+    "auroc": 0.8135,
+    "OE": {
+     "valeur": 0.904,
+     "ic95": [
+      0.7885,
+      1.0254
+     ]
+    },
+    "ordonnee": {
+     "valeur": -0.138,
+     "ic95": [
+      -0.3214,
+      0.0348
+     ]
+    },
+    "pente": {
+     "valeur": 1.039,
+     "ic95": [
+      0.8927,
+      1.2156
+     ]
+    }
+   }
+  },
+  "chirurgie cardiaque": {
+   "n": 1656,
+   "deces": 80,
+   "M0": {
+    "auroc": 0.6389,
+    "OE": {
+     "valeur": 0.308,
+     "ic95": [
+      0.2419,
+      0.3776
+     ]
+    },
+    "ordonnee": {
+     "valeur": -1.323,
+     "ic95": [
+      -1.5747,
+      -1.104
+     ]
+    },
+    "pente": {
+     "valeur": 1.307,
+     "ic95": [
+      0.5527,
+      2.0173
+     ]
+    }
+   },
+   "M2_saps24": {
+    "auroc": 0.8427,
+    "OE": {
+     "valeur": 0.709,
+     "ic95": [
+      0.5633,
+      0.855
+     ]
+    },
+    "ordonnee": {
+     "valeur": -0.415,
+     "ic95": [
+      -0.6817,
+      -0.1934
+     ]
+    },
+    "pente": {
+     "valeur": 1.134,
+     "ic95": [
+      0.9527,
+      1.337
+     ]
+    }
+   }
+  },
+  "médicale": {
+   "n": 2812,
+   "deces": 577,
+   "M0": {
+    "auroc": 0.6618,
+    "OE": {
+     "valeur": 1.476,
+     "ic95": [
+      1.3781,
+      1.5819
+     ]
+    },
+    "ordonnee": {
+     "valeur": 0.503,
+     "ic95": [
+      0.4116,
+      0.6004
+     ]
+    },
+    "pente": {
+     "valeur": 0.871,
+     "ic95": [
+      0.7374,
+      1.0082
+     ]
+    }
+   },
+   "M2_saps24": {
+    "auroc": 0.7534,
+    "OE": {
+     "valeur": 1.151,
+     "ic95": [
+      1.0799,
+      1.233
+     ]
+    },
+    "ordonnee": {
+     "valeur": 0.213,
+     "ic95": [
+      0.1153,
+      0.3198
+     ]
+    },
+    "pente": {
+     "valeur": 0.834,
+     "ic95": [
+      0.7474,
+      0.9301
+     ]
+    }
+   }
+  },
+  "chirurgicale": {
+   "n": 2340,
+   "deces": 353,
+   "M0": {
+    "auroc": 0.7384,
+    "OE": {
+     "valeur": 1.113,
+     "ic95": [
+      1.0129,
+      1.206
+     ]
+    },
+    "ordonnee": {
+     "valeur": 0.131,
+     "ic95": [
+      0.0156,
+      0.2317
+     ]
+    },
+    "pente": {
+     "valeur": 1.493,
+     "ic95": [
+      1.3069,
+      1.6959
+     ]
+    }
+   },
+   "M2_saps24": {
+    "auroc": 0.8262,
+    "OE": {
+     "valeur": 1.271,
+     "ic95": [
+      1.1592,
+      1.3761
+     ]
+    },
+    "ordonnee": {
+     "valeur": 0.329,
+     "ic95": [
+      0.1999,
+      0.4399
+     ]
+    },
+    "pente": {
+     "valeur": 1.146,
+     "ic95": [
+      1.0325,
+      1.2831
+     ]
+    }
+   }
+  }
+ },
+ "interaction_unite": {
+  "M0": {
+   "rapport_vraisemblance": 326.01,
+   "ddl": 6,
+   "p": 2.1739026849723956e-67
+  },
+  "M2_saps24": {
+   "rapport_vraisemblance": 62.23,
+   "ddl": 6,
+   "p": 1.580939904530559e-11
+  }
+ },
+ "sensibilites": {
+  "saps_fourni_cas_complets": {
+   "n": 7672,
+   "deces": 1102,
+   "C1_contre_reference": 0.1505,
+   "ic95": [
+    0.1361,
+    0.1664
+   ],
+   "reference": "SAPS-I fourni",
+   "contrastes": {
+    "C1_principal": {
+     "delta": 0.1414,
+     "ic95": [
+      0.125,
+      0.1568
+     ]
+    },
+    "C2": {
+     "delta": 0.0049,
+     "ic95": [
+      -0.0009,
+      0.0112
+     ]
+    },
+    "C3": {
+     "delta": 0.0179,
+     "ic95": [
+      0.0115,
+      0.0246
+     ]
+    },
+    "C4": {
+     "delta": 0.0334,
+     "ic95": [
+      0.0263,
+      0.0404
+     ]
+    }
+   }
+  },
+  "sans_duree_moins_un": {
+   "n": 7893,
+   "deces": 1153,
+   "C1_contre_reference": 0.1464,
+   "ic95": [
+    0.13,
+    0.1619
+   ],
+   "reference": "M0",
+   "contrastes": {
+    "C1_principal": {
+     "delta": 0.1464,
+     "ic95": [
+      0.13,
+      0.1619
+     ]
+    },
+    "C2": {
+     "delta": 0.0042,
+     "ic95": [
+      -0.0013,
+      0.0112
+     ]
+    },
+    "C3": {
+     "delta": 0.0181,
+     "ic95": [
+      0.012,
+      0.024
+     ]
+    },
+    "C4": {
+     "delta": 0.0338,
+     "ic95": [
+      0.0266,
+      0.0411
+     ]
+    }
+   }
+  },
+  "sans_sejours_sans_signes_vitaux": {
+   "n": 7872,
+   "deces": 1130,
+   "C1_contre_reference": 0.1398,
+   "ic95": [
+    0.1239,
+    0.1557
+   ],
+   "reference": "M0",
+   "contrastes": {
+    "C1_principal": {
+     "delta": 0.1398,
+     "ic95": [
+      0.1239,
+      0.1557
+     ]
+    },
+    "C2": {
+     "delta": 0.0044,
+     "ic95": [
+      -0.003,
+      0.0109
+     ]
+    },
+    "C3": {
+     "delta": 0.0176,
+     "ic95": [
+      0.0115,
+      0.0241
+     ]
+    },
+    "C4": {
+     "delta": 0.0342,
+     "ic95": [
+      0.0271,
+      0.042
+     ]
+    }
+   }
+  },
+  "sans_deces_a_2_jours": {
+   "n": 7795,
+   "deces": 948,
+   "C1_contre_reference": 0.1476,
+   "ic95": [
+    0.13,
+    0.1646
+   ],
+   "reference": "M0",
+   "contrastes": {
+    "C1_principal": {
+     "delta": 0.1476,
+     "ic95": [
+      0.13,
+      0.1646
+     ]
+    },
+    "C2": {
+     "delta": 0.0032,
+     "ic95": [
+      -0.0042,
+      0.0108
+     ]
+    },
+    "C3": {
+     "delta": 0.0207,
+     "ic95": [
+      0.0136,
+      0.0284
+     ]
+    },
+    "C4": {
+     "delta": 0.0303,
+     "ic95": [
+      0.0208,
+      0.0389
+     ]
+    }
+   }
+  }
+ }
+}
