@@ -1,0 +1,744 @@
+{
+ "M2_saps24": {
+  "choisi": {
+   "learning_rate": 0.03,
+   "max_iter": 150,
+   "max_leaf_nodes": 15
+  },
+  "essais": [
+   {
+    "perte": 0.33759,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.32938,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.32621,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.32461,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.32902,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.32463,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.32552,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.33036,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.32519,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.3254,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.33208,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.34811,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 15
+   }
+  ],
+  "n_variables": 63
+ },
+ "M1_saps24": {
+  "choisi": {
+   "C": 0.002310129700083158
+  },
+  "essais": [
+   {
+    "perte": 0.36046,
+    "C": 0.0001
+   },
+   {
+    "perte": 0.34312,
+    "C": 0.0002848035868435802
+   },
+   {
+    "perte": 0.33168,
+    "C": 0.0008111308307896872
+   },
+   {
+    "perte": 0.32673,
+    "C": 0.002310129700083158
+   },
+   {
+    "perte": 0.3279,
+    "C": 0.006579332246575682
+   },
+   {
+    "perte": 0.33434,
+    "C": 0.01873817422860383
+   },
+   {
+    "perte": 0.34496,
+    "C": 0.05336699231206307
+   },
+   {
+    "perte": 0.3586,
+    "C": 0.1519911082952933
+   },
+   {
+    "perte": 0.37407,
+    "C": 0.4328761281083057
+   },
+   {
+    "perte": 0.39059,
+    "C": 1.232846739442066
+   },
+   {
+    "perte": 0.40527,
+    "C": 3.5111917342151275
+   },
+   {
+    "perte": 0.41595,
+    "C": 10.0
+   }
+  ],
+  "n_variables": 63
+ },
+ "M2_tout24": {
+  "choisi": {
+   "learning_rate": 0.03,
+   "max_iter": 600,
+   "max_leaf_nodes": 3
+  },
+  "essais": [
+   {
+    "perte": 0.33514,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.32444,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.32052,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.31917,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.3239,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.31847,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.31848,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.32365,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.31805,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.32023,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.32444,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.34671,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 15
+   }
+  ],
+  "n_variables": 186
+ },
+ "M1_tout24": {
+  "choisi": {
+   "C": 0.0008111308307896872
+  },
+  "essais": [
+   {
+    "perte": 0.34469,
+    "C": 0.0001
+   },
+   {
+    "perte": 0.32999,
+    "C": 0.0002848035868435802
+   },
+   {
+    "perte": 0.3223,
+    "C": 0.0008111308307896872
+   },
+   {
+    "perte": 0.32327,
+    "C": 0.002310129700083158
+   },
+   {
+    "perte": 0.33446,
+    "C": 0.006579332246575682
+   },
+   {
+    "perte": 0.35914,
+    "C": 0.01873817422860383
+   },
+   {
+    "perte": 0.40311,
+    "C": 0.05336699231206307
+   },
+   {
+    "perte": 0.47726,
+    "C": 0.1519911082952933
+   },
+   {
+    "perte": 0.59519,
+    "C": 0.4328761281083057
+   },
+   {
+    "perte": 0.78209,
+    "C": 1.232846739442066
+   },
+   {
+    "perte": 1.09884,
+    "C": 3.5111917342151275
+   },
+   {
+    "perte": 1.63197,
+    "C": 10.0
+   }
+  ],
+  "n_variables": 186
+ },
+ "M2_tout48": {
+  "choisi": {
+   "learning_rate": 0.03,
+   "max_iter": 300,
+   "max_leaf_nodes": 8
+  },
+  "essais": [
+   {
+    "perte": 0.30991,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.29936,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.29372,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.29353,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.29817,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.29116,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.28914,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.29611,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.29294,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.28938,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.29282,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.31666,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 15
+   }
+  ],
+  "n_variables": 186
+ },
+ "M1_tout48": {
+  "choisi": {
+   "C": 0.002310129700083158
+  },
+  "essais": [
+   {
+    "perte": 0.33088,
+    "C": 0.0001
+   },
+   {
+    "perte": 0.31197,
+    "C": 0.0002848035868435802
+   },
+   {
+    "perte": 0.30125,
+    "C": 0.0008111308307896872
+   },
+   {
+    "perte": 0.30079,
+    "C": 0.002310129700083158
+   },
+   {
+    "perte": 0.31183,
+    "C": 0.006579332246575682
+   },
+   {
+    "perte": 0.33855,
+    "C": 0.01873817422860383
+   },
+   {
+    "perte": 0.38943,
+    "C": 0.05336699231206307
+   },
+   {
+    "perte": 0.48029,
+    "C": 0.1519911082952933
+   },
+   {
+    "perte": 0.64246,
+    "C": 0.4328761281083057
+   },
+   {
+    "perte": 0.93142,
+    "C": 1.232846739442066
+   },
+   {
+    "perte": 1.3982,
+    "C": 3.5111917342151275
+   },
+   {
+    "perte": 2.04627,
+    "C": 10.0
+   }
+  ],
+  "n_variables": 186
+ },
+ "abl_tout_comptes24": {
+  "choisi": {
+   "learning_rate": 0.03,
+   "max_iter": 300,
+   "max_leaf_nodes": 8
+  },
+  "essais": [
+   {
+    "perte": 0.33521,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.32407,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.31951,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.31859,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.32367,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.318,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.31744,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.32282,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.31779,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.31866,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.32335,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.34365,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 15
+   }
+  ],
+  "n_variables": 223
+ },
+ "abl_comptes24": {
+  "choisi": {
+   "learning_rate": 0.03,
+   "max_iter": 300,
+   "max_leaf_nodes": 5
+  },
+  "essais": [
+   {
+    "perte": 0.37498,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.37195,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.37244,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.37427,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.37167,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.37153,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.37452,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.38117,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.37251,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.37471,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.38255,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.39716,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 15
+   }
+  ],
+  "n_variables": 37
+ },
+ "abl_derniere24": {
+  "choisi": {
+   "learning_rate": 0.03,
+   "max_iter": 600,
+   "max_leaf_nodes": 3
+  },
+  "essais": [
+   {
+    "perte": 0.33722,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.33065,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.32659,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.32601,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.32814,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.32536,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.32626,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.3295,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.32508,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.32728,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.33154,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.34273,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 15
+   }
+  ],
+  "n_variables": 42
+ },
+ "abl_derniere_tirage24": {
+  "choisi": {
+   "learning_rate": 0.03,
+   "max_iter": 300,
+   "max_leaf_nodes": 5
+  },
+  "essais": [
+   {
+    "perte": 0.33824,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.33258,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.33148,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.33204,
+    "learning_rate": 0.03,
+    "max_iter": 150,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.33151,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.32964,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.33237,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.33918,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 15
+   },
+   {
+    "perte": 0.33026,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 3
+   },
+   {
+    "perte": 0.33252,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 5
+   },
+   {
+    "perte": 0.33944,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 8
+   },
+   {
+    "perte": 0.35562,
+    "learning_rate": 0.03,
+    "max_iter": 600,
+    "max_leaf_nodes": 15
+   }
+  ],
+  "n_variables": 42
+ }
+}
